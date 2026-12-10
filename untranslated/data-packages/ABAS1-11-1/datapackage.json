@@ -12,7 +12,24 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number"
+            "type": "integer"
+          },
+          {
+            "name": "SERIES",
+            "type": "string"
+          },
+          {
+            "name": "REF_AREA",
+            "type": "number",
+            "constraints": {
+              "enum": [
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string"
           },
           {
             "name": "Value",
@@ -24,5 +41,5 @@
   ],
   "profile": "data-package",
   "name": "ABAS1-11-1",
-  "title": "indicators.ABAS1-11-1-title"
+  "title": "Tourism direct GDP as a proportion of total GDP and in growth rate"
 }

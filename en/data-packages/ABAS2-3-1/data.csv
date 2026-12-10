@@ -1,76 +1,76 @@
-Year,SERIES,REF_AREA,AGE,COMPOSITE_BREAKDOWN,UNIT_MEASURE,Value
-2010,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,505.5
-2011,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,504.9
-2012,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,518.9
-2013,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,507.5
-2014,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,529.1
-2015,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,544.1
-2016,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,554.5
-2017,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,542.6
-2018,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,565.0
-2019,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,587.7
-2020,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,554.2
-2021,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,608.3
-2022,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,615.6
-2023,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,578.8
-2024,SH_DTH_NCOM,,Y30T70,,PER_100000_POP,583.3
-2010,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,203.5
-2011,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,197.4
-2012,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,186.4
-2013,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,187.9
-2014,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,196.7
-2015,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,211.7
-2016,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,222.9
-2017,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,206.0
-2018,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,239.8
-2019,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,228.6
-2020,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,238.3
-2021,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,292.7
-2022,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,285.3
-2023,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,233.1
-2024,SH_DTH_NCOM,,Y30T70,NCD_CARDIO,PER_100000_POP,247.9
-2010,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,100.7
-2011,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,96.3
-2012,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,110.7
-2013,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,119.9
-2014,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,112.2
-2015,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,122.3
-2016,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,118.2
-2017,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,130.9
-2018,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,119.7
-2019,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,129.2
-2020,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,129.6
-2021,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,122.6
-2022,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,126.4
-2023,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,124.3
-2024,SH_DTH_NCOM,,Y30T70,NCD_CNCR,PER_100000_POP,130.5
-2010,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,187.0
-2011,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,201.3
-2012,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,211.8
-2013,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,188.5
-2014,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,207.5
-2015,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,200.5
-2016,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,204.3
-2017,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,196.8
-2018,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,194.2
-2019,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,219.0
-2020,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,176.6
-2021,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,185.0
-2022,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,196.4
-2023,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,212.4
-2024,SH_DTH_NCOM,,Y30T70,NCD_DIABTS,PER_100000_POP,195.4
-2010,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,14.3
-2011,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,9.9
-2012,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,10.0
-2013,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,11.2
-2014,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,12.7
-2015,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,9.6
-2016,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,9.1
-2017,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,8.9
-2018,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,11.3
-2019,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,10.9
-2020,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,9.7
-2021,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,8.1
-2022,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,7.5
-2023,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,9.0
-2024,SH_DTH_NCOM,,Y30T70,NCD_CRESPD,PER_100000_POP,9.5
+Year,SERIES,Reference area,Age,COMPOSITE_BREAKDOWN,UNIT_MEASURE,Value
+2010,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",505.5
+2011,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",504.9
+2012,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",518.9
+2013,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",507.5
+2014,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",529.1
+2015,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",544.1
+2016,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",554.5
+2017,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",542.6
+2018,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",565.0
+2019,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",587.7
+2020,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",554.2
+2021,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",608.3
+2022,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",615.6
+2023,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",578.8
+2024,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,,"Per 100,000 population",583.3
+2010,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",203.5
+2011,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",197.4
+2012,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",186.4
+2013,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",187.9
+2014,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",196.7
+2015,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",211.7
+2016,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",222.9
+2017,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",206.0
+2018,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",239.8
+2019,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",228.6
+2020,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",238.3
+2021,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",292.7
+2022,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",285.3
+2023,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",233.1
+2024,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cardiovascular disease,"Per 100,000 population",247.9
+2010,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",100.7
+2011,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",96.3
+2012,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",110.7
+2013,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",119.9
+2014,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",112.2
+2015,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",122.3
+2016,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",118.2
+2017,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",130.9
+2018,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",119.7
+2019,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",129.2
+2020,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",129.6
+2021,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",122.6
+2022,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",126.4
+2023,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",124.3
+2024,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Cancer,"Per 100,000 population",130.5
+2010,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",187.0
+2011,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",201.3
+2012,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",211.8
+2013,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",188.5
+2014,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",207.5
+2015,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",200.5
+2016,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",204.3
+2017,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",196.8
+2018,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",194.2
+2019,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",219.0
+2020,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",176.6
+2021,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",185.0
+2022,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",196.4
+2023,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",212.4
+2024,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Diabetes,"Per 100,000 population",195.4
+2010,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",14.3
+2011,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",9.9
+2012,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",10.0
+2013,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",11.2
+2014,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",12.7
+2015,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",9.6
+2016,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",9.1
+2017,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",8.9
+2018,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",11.3
+2019,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",10.9
+2020,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",9.7
+2021,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",8.1
+2022,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",7.5
+2023,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",9.0
+2024,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease [3.4.1]",,30 to exact 70 years old,Non-communicable disease: Chronic respiratory disease,"Per 100,000 population",9.5

@@ -1,16 +1,16 @@
-Year,SERIES,REF_AREA,UNIT_MEASURE,Value
-2010,ST_EMP_TRSMN,,NUMBER,27741
-2011,ST_EMP_TRSMN,,NUMBER,28608
-2012,ST_EMP_TRSMN,,NUMBER,29177
-2013,ST_EMP_TRSMN,,NUMBER,29419
-2014,ST_EMP_TRSMN,,NUMBER,29631
-2015,ST_EMP_TRSMN,,NUMBER,29634
-2016,ST_EMP_TRSMN,,NUMBER,30801
-2017,ST_EMP_TRSMN,,NUMBER,31085
-2018,ST_EMP_TRSMN,,NUMBER,31367
-2019,ST_EMP_TRSMN,,NUMBER,31550
-2020,ST_EMP_TRSMN,,NUMBER,31407
-2021,ST_EMP_TRSMN,,NUMBER,26910
-2022,ST_EMP_TRSMN,,NUMBER,27355
-2023,ST_EMP_TRSMN,,NUMBER,27796
-2024,ST_EMP_TRSMN,,NUMBER,28217
+Year,SERIES,Reference area,UNIT_MEASURE,Value
+2010,Employed persons in the tourism industries (number) [8.9.2],,Number,27741
+2011,Employed persons in the tourism industries (number) [8.9.2],,Number,28608
+2012,Employed persons in the tourism industries (number) [8.9.2],,Number,29177
+2013,Employed persons in the tourism industries (number) [8.9.2],,Number,29419
+2014,Employed persons in the tourism industries (number) [8.9.2],,Number,29631
+2015,Employed persons in the tourism industries (number) [8.9.2],,Number,29634
+2016,Employed persons in the tourism industries (number) [8.9.2],,Number,30801
+2017,Employed persons in the tourism industries (number) [8.9.2],,Number,31085
+2018,Employed persons in the tourism industries (number) [8.9.2],,Number,31367
+2019,Employed persons in the tourism industries (number) [8.9.2],,Number,31550
+2020,Employed persons in the tourism industries (number) [8.9.2],,Number,31407
+2021,Employed persons in the tourism industries (number) [8.9.2],,Number,26910
+2022,Employed persons in the tourism industries (number) [8.9.2],,Number,27355
+2023,Employed persons in the tourism industries (number) [8.9.2],,Number,27796
+2024,Employed persons in the tourism industries (number) [8.9.2],,Number,28217

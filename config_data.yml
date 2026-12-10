@@ -326,7 +326,9 @@ translations:
   # This pulls in translations from a local 'translations' folder.
   - class: TranslationInputYaml
     source: translations
-    
+  - class: TranslationInputSdmx
+    source: https://raw.githubusercontent.com/NRP-Mauritius/SDG-Data/refs/heads/develop/datastructure.xml
+  
 # Reporting status extra fields
 # -----------------------------
 # This allows the build to generate stats for reporting status by additional

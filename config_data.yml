@@ -53,10 +53,10 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_StructureSpecific
-    source: SDG SOURCE XML FILE
-    dsd: SDG SOURCE DSD
+    source: https://raw.githubusercontent.com/NRP-Mauritius/SDG-Data/refs/heads/develop/data/Mauritius.xml
+    dsd: https://raw.githubusercontent.com/NRP-Mauritius/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
-      REF_AREA|[COUNTRYCODE]: ''
+      REF_AREA|MU: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
@@ -69,7 +69,10 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     'SDG INDICATOR CODE': ABASCODE
+     'SE_ADT_ACTS': ABAS1-9-1
+     'ST_GDP_ZS': ABAS1-11-1
+     'ST_EMP_TRSMN': ABAS1-11-2
+     'SH_DTH_NCOM': ABAS2-3-1
 
 skip_indicators:
   - 1.1.1

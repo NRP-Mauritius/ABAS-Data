@@ -56,7 +56,7 @@ inputs:
     source: https://raw.githubusercontent.com/NRP-Mauritius/SDG-Data/refs/heads/develop/data/Mauritius.xml
     dsd: https://raw.githubusercontent.com/NRP-Mauritius/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
-      REF_AREA|MU:''
+      REF_AREA|MU: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE

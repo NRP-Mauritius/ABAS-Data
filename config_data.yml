@@ -104,9 +104,10 @@ inputs:
   #   17-4-1: ABAS1-1-1
 
 #  for remote SDG word meta files
-  #- class: InputWordMetaRemote
-  #  indicator_id_map:
-  #    'https://github.com/SDG-Kenya/Data/raw/refs/heads/develop/meta/17-4-1.docm': ABAS1-1-1
+  - class: InputWordMetaRemote
+    indicator_id_map:
+      'https://github.com/NRP-Mauritius/SDG-Data/blob/add-metadata-to-891/meta/8-9-1.docm': ABAS1-11-1
+     # https://github.com/NRP-Mauritius/SDG-Data/raw/refs/heads/develop/meta/8-9-1.docm
      
 #  to override any SDG metadata with the ABAS metadata contained in the meta-overrides folder
   - class: InputYamlMeta
